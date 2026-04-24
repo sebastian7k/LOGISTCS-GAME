@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import "./App.css";
+import "./app.css";
 import { motion, AnimatePresence } from "framer-motion";
 
 const bg = "/images/bg-logistics.jpg";
