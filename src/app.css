@@ -1,0 +1,322 @@
+/* =====================================================
+   RESET
+===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background: #05070d;
+  color: #ffffff;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   APP BACKGROUND
+===================================================== */
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px;
+}
+
+/* =====================================================
+   MAIN SCREEN CARD
+===================================================== */
+.screen {
+  width: 100%;
+  max-width: 1050px;
+
+  background: rgba(10, 14, 28, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: 28px;
+  padding: 34px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255,255,255,.04);
+
+  text-align: center;
+}
+
+/* =====================================================
+   TITLES
+===================================================== */
+h1,
+h2 {
+  margin-bottom: 14px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.3rem);
+}
+
+p {
+  font-size: 1.05rem;
+  color: #d7dbe7;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.desc {
+  max-width: 720px;
+  margin: 0 auto 22px;
+}
+
+/* =====================================================
+   IMAGES
+===================================================== */
+.main-image {
+  width: 100%;
+  max-width: 760px;
+  max-height: 440px;
+
+  object-fit: contain;
+  object-position: center;
+
+  display: block;
+  margin: 18px auto 28px;
+
+  border-radius: 18px;
+  background: rgba(255,255,255,.03);
+
+  box-shadow:
+    0 18px 35px rgba(0,0,0,.45),
+    inset 0 0 0 1px rgba(255,255,255,.04);
+}
+
+/* =====================================================
+   HUD
+===================================================== */
+.hud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+
+  margin-bottom: 26px;
+}
+
+.hud div {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,.08);
+
+  padding: 14px 12px;
+  border-radius: 16px;
+
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* =====================================================
+   OPTIONS GRID
+===================================================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: 0.22s ease;
+}
+
+.primary-btn,
+.option-btn {
+  border-radius: 16px;
+  padding: 15px 20px;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+/* Primary */
+.primary-btn {
+  background: linear-gradient(135deg, #ff6a00, #ff3c00);
+  color: white;
+  min-width: 220px;
+
+  box-shadow:
+    0 12px 25px rgba(255, 90, 0, 0.25);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.08);
+}
+
+.primary-btn:active {
+  transform: scale(0.98);
+}
+
+/* Option */
+.option-btn {
+  background: rgba(255,255,255,.045);
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.option-btn:hover {
+  transform: translateY(-3px);
+  background: rgba(255,255,255,.09);
+  border-color: rgba(255,255,255,.18);
+}
+
+/* =====================================================
+   RESULT / SCORE BOX
+===================================================== */
+.impact-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin: 20px 0 28px;
+}
+
+.impact-box span {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.08);
+
+  padding: 12px 18px;
+  border-radius: 14px;
+
+  font-weight: 800;
+  min-width: 110px;
+}
+
+/* =====================================================
+   SPECIAL TITLES
+===================================================== */
+.success-title {
+  color: #49ff9f;
+  text-shadow: 0 0 18px rgba(73,255,159,.18);
+}
+
+.danger-title {
+  color: #ff5d5d;
+  text-shadow: 0 0 18px rgba(255,93,93,.18);
+}
+
+/* =====================================================
+   INLINE FLEX ROW
+===================================================== */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f1c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27304a;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #39456a;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 900px) {
+  .screen {
+    padding: 24px;
+  }
+
+  .main-image {
+    max-height: 340px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hud {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-image {
+    max-height: 280px;
+  }
+
+  .primary-btn,
+  .option-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .screen {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  .main-image {
+    max-height: 220px;
+    border-radius: 14px;
+  }
+}
